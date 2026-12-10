@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/trishankpaila29/leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [0048-rotate-image](https://github.com/trishankpaila29/leetcode/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/trishankpaila29/leetcode/tree/main/0050-powx-n/) | Medium |
 | [0507-perfect-number](https://github.com/trishankpaila29/leetcode/tree/master/0507-perfect-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/trishankpaila29/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/trishankpaila29/leetcode/tree/master/0836-rectangle-overlap) |
@@ -334,4 +335,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/trishankpaila29/leetcode/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/trishankpaila29/leetcode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0050-powx-n](https://github.com/trishankpaila29/leetcode/tree/main/0050-powx-n/) | Medium |
 <!---LeetCode Topics End-->
