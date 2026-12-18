@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/trishankpaila29/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/trishankpaila29/leetcode/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/trishankpaila29/leetcode/tree/master/0704-binary-search) |
+| [0832-flipping-an-image](https://github.com/trishankpaila29/leetcode/tree/main/0832-flipping-an-image/) | Easy |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/trishankpaila29/leetcode/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/trishankpaila29/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/trishankpaila29/leetcode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/trishankpaila29/leetcode/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/trishankpaila29/leetcode/tree/master/0031-next-permutation) |
 | [0088-merge-sorted-array](https://github.com/trishankpaila29/leetcode/tree/master/0088-merge-sorted-array) |
+| [0832-flipping-an-image](https://github.com/trishankpaila29/leetcode/tree/main/0832-flipping-an-image/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/trishankpaila29/leetcode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2367-number-of-arithmetic-triplets](https://github.com/trishankpaila29/leetcode/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [2396-strictly-palindromic-number](https://github.com/trishankpaila29/leetcode/tree/master/2396-strictly-palindromic-number) |
@@ -232,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0832-flipping-an-image](https://github.com/trishankpaila29/leetcode/tree/main/0832-flipping-an-image/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/trishankpaila29/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/trishankpaila29/leetcode/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/trishankpaila29/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -250,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/trishankpaila29/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/trishankpaila29/leetcode/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/trishankpaila29/leetcode/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
+| [0832-flipping-an-image](https://github.com/trishankpaila29/leetcode/tree/main/0832-flipping-an-image/) | Easy |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/trishankpaila29/leetcode/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 | [1901-find-a-peak-element-ii](https://github.com/trishankpaila29/leetcode/tree/main/1901-find-a-peak-element-ii/) | Medium |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/trishankpaila29/leetcode/tree/main/2545-sort-the-students-by-their-kth-score/) | Medium |
@@ -257,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0645-set-mismatch](https://github.com/trishankpaila29/leetcode/tree/master/0645-set-mismatch) |
+| [0832-flipping-an-image](https://github.com/trishankpaila29/leetcode/tree/main/0832-flipping-an-image/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/trishankpaila29/leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/trishankpaila29/leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Prefix Sum
